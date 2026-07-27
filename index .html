@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chocolate Cake Recipe and Order Form</title>
+
+    <style>
+
+        /* Element Selector */
+        body{
+            font-family: Arial, sans-serif;
+            background-image: url("cakebg.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: black;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #mainHeading{
+            color: darkred;
+            text-align: center;
+            font-size: 42px;
+            font-weight: bold;
+        }
+
+        /* Class Selector */
+        .sectionHeading{
+            color: darkblue;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        table{
+            border-collapse: collapse;
+            background-color: rgba(255,255,255,0.9);
+            color: black;
+            font-weight: bold;
+        }
+
+        th{
+            background-color: brown;
+            color: white;
+        }
+
+        td, th{
+            padding: 10px;
+            border: 1px solid black;
+        }
+
+        ul, ol{
+            color: black;
+            font-weight: bold;
+        }
+
+        p{
+            color: darkred;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        form{
+            background-color: rgba(255,255,255,0.9);
+            width: 400px;
+            padding: 20px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        label{
+            color: black;
+            font-weight: bold;
+        }
+
+        input[type="text"], textarea{
+            width: 95%;
+            padding: 8px;
+            font-weight: bold;
+            border: 1px solid gray;
+        }
+
+        input[type="submit"], input[type="reset"]{
+            background-color: brown;
+            color: white;
+            font-weight: bold;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover{
+            background-color: darkred;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="mainHeading">Chocolate Cake Recipe</h1>
+
+    <center>
+        <img src="recipe.jpg" alt="Chocolate Cake" width="300" height="200">
+    </center>
+
+    <h2 class="sectionHeading">Recipe Details</h2>
+
+    <table border="1">
+        <tr>
+            <th>Recipe Name</th>
+            <td>Chocolate Cake</td>
+        </tr>
+        <tr>
+            <th>Preparation Time</th>
+            <td>15 Minutes</td>
+        </tr>
+        <tr>
+            <th>Cooking Time</th>
+            <td>35 Minutes</td>
+        </tr>
+        <tr>
+            <th>Serves</th>
+            <td>4 People</td>
+        </tr>
+    </table>
+
+    <h2 class="sectionHeading">Ingredients</h2>
+
+    <ul>
+        <li>2 Cups Flour</li>
+        <li>1 Cup Sugar</li>
+        <li>2 Eggs</li>
+        <li>1/2 Cup Cocoa Powder</li>
+        <li>1 Tsp Baking Powder</li>
+        <li>1 Cup Milk</li>
+    </ul>
+
+    <h2 class="sectionHeading">Preparation Steps</h2>
+
+    <ol>
+        <li>Mix flour, sugar, cocoa powder and baking powder.</li>
+        <li>Add eggs and milk and mix well.</li>
+        <li>Pour the batter into a baking tray.</li>
+        <li>Bake at 180°C for 35 minutes.</li>
+        <li>Cool the cake and serve.</li>
+    </ol>
+
+    <h2 class="sectionHeading">Nutrition Table</h2>
+
+    <table border="1">
+        <tr>
+            <th>Nutrient</th>
+            <th>Amount</th>
+        </tr>
+        <tr>
+            <td>Calories</td>
+            <td>320 kcal</td>
+        </tr>
+        <tr>
+            <td>Protein</td>
+            <td>5 g</td>
+        </tr>
+        <tr>
+            <td>Carbohydrates</td>
+            <td>48 g</td>
+        </tr>
+        <tr>
+            <td>Fat</td>
+            <td>12 g</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <p align="center">
+        <b>Enjoy Your Delicious Chocolate Cake!</b>
+    </p>
+
+    <hr>
+
+    <h1 id="mainHeading">Chocolate Cake Order Form</h1>
+
+    <form>
+
+        <label>Customer Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone"><br><br>
+
+        <label>Cake Size:</label><br>
+        <input type="radio" name="size"> Small<br>
+        <input type="radio" name="size"> Medium<br>
+        <input type="radio" name="size"> Large<br><br>
+
+        <label>Choose Toppings:</label><br>
+        <input type="checkbox"> Chocolate Chips<br>
+        <input type="checkbox"> Nuts<br>
+        <input type="checkbox"> Cherries<br>
+        <input type="checkbox"> Cream<br><br>
+
+        <label>Delivery Address:</label><br>
+        <textarea rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Place Order">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
